@@ -3,6 +3,7 @@
  * Autor: Emmanuel Murillo Usuga
  * Fecha: Agosto 2025
  * Licencia: GNU GPL v3
+ * W
  */
 
 package app;
